@@ -8,8 +8,8 @@ As a maven project, ORE takes most of it's dependencies from maven central. Howe
 
 | Jar  | Source | Group ID | Artifact ID | Version |
 | ------------- | ------------- | --- | --- | --- |
-| AMC_CLI  | SAP AMC - NisB Project  | om.sap.research | AMC-CLI | 1.0-SNAPSHOT |
-| Content Cell  | Content Cell  | | | |
+| amc_cli.jar | SAP AMC - NisB Project  | `com.sap.research` | `AMC-CLI` | `1.0-SNAPSHOT` |
+| cesm.jar  | CESM paper by Haggai Roitman  | `ac.technion.schemamatching` | `CESM` | `1.0-SNAPSHOT` |
 
 To install a jar, create a maven run configuration with the following parameters:
 `install:install-file -Dfile=path/to/someJar.jar -DgroupId=my.group.id -DartifactId=myArtifact -Dversion=myVersion -Dpackaging=jar`
