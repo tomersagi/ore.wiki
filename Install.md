@@ -8,8 +8,14 @@ As a maven project, ORE takes most of it's dependencies from maven central. Howe
 
 | Jar  | Source | Group ID | Artifact ID | Version |
 | ------------- | ------------- | --- | --- | --- |
-| amc_cli.jar | SAP AMC - NisB Project  | `com.sap.research` | `AMC-CLI` | `1.0-SNAPSHOT` |
+| amc_cli.jar | NisB Project  | `com.sap.research` | `AMC-CLI` | `1.0-SNAPSHOT` |
+| DataManagementLayer.jar | NisB Project  | `eu.nisb` | `DataManagementLayer` | `1.0-SNAPSHOT` |
 | cesm.jar  | CESM paper by Haggai Roitman  | `ac.technion.schemamatching` | `CESM` | `1.0-SNAPSHOT` |
+| DBInterface.jar  | Boosting paper by Tomer Sagi  | `ac.technion.schemamatching` | `DBInterface` | `1.0-SNAPSHOT` |
+| SMB.jar  | Boosting paper by Tomer Sagi  | `ac.technion.schemamatching` | `CESM` | `1.0-SNAPSHOT` |
+| ontobuilder.core.jar  | [Ontobuilder Project](https://bitbucket.org/tomers77/ontobuilderdev)  | `ac.technion.schemamatching` | `ob-core` | `1.0-SNAPSHOT` |
+| ontobuilder.matching.jar  | [Ontobuilder Project](https://bitbucket.org/tomers77/ontobuilderdev)  | `ac.technion.schemamatching` | `ob-matching` | `1.0-SNAPSHOT` |
+| ontobuilder.io.jar  | [Ontobuilder Project](https://bitbucket.org/tomers77/ontobuilderdev)  | `ac.technion.schemamatching` | `ob-io` | `1.0-SNAPSHOT` |
 
 To install a jar, create a maven run configuration with the following parameters:
 `install:install-file -Dfile=path/to/someJar.jar -DgroupId=my.group.id -DartifactId=myArtifact -Dversion=myVersion -Dpackaging=jar`
