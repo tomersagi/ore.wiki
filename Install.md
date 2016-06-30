@@ -16,6 +16,12 @@ As a maven project, ORE takes most of it's dependencies from maven central. Howe
 | ontobuilder.core.jar  | [Ontobuilder Project](https://bitbucket.org/tomers77/ontobuilderdev)  | `ac.technion.schemamatching` | `ob-core` | `1.0-SNAPSHOT` |
 | ontobuilder.matching.jar  | [Ontobuilder Project](https://bitbucket.org/tomers77/ontobuilderdev)  | `ac.technion.schemamatching` | `ob-matching` | `1.0-SNAPSHOT` |
 | ontobuilder.io.jar  | [Ontobuilder Project](https://bitbucket.org/tomers77/ontobuilderdev)  | `ac.technion.schemamatching` | `ob-io` | `1.0-SNAPSHOT` |
+| rita-latest.jar  | [RiTa Project](https://github.com/dhowe/RiTa)  | `rita` | `core` | `2016` |
+| processMatchingTools.jar  | [TUE - IS BPM group](http://is.ieis.tue.nl/research/bpmNew/)  | `nl.tue.is` | `processMatchingTools ` | `1.0-SNAPSHOT` |
+| jbpt-core.jar  | [jBPT - Artem Polvyanyy](https://github.com/jbpt/)  | `org.jbpt` | `jbpt-core` | `0.2.393` |
+| jbpt-bp.jar  | [jBPT - Artem Polvyanyy](https://github.com/jbpt/)  | `org.jbpt` | `jbpt-bp` | `0.2.393` |
+| jbpt-petri.jar  | [jBPT - Artem Polvyanyy](https://github.com/jbpt/)  | `org.jbpt` | `jbpt-petri` | `0.2.393` |
+
 
 To install a jar, create a maven run configuration with the following parameters:
 `install:install-file -Dfile=path/to/someJar.jar -DgroupId=my.group.id -DartifactId=myArtifact -Dversion=myVersion -Dpackaging=jar`
